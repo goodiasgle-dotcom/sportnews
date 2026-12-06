@@ -1,5 +1,41 @@
 [
   {
+    "id": "A9HYlM3ttBA",
+    "videoId": "A9HYlM3ttBA",
+    "title": "18 χρόνια από την δολοφονία του Γρηγορόπουλου– Η αυτόπτης μάρτυρας που τράβηξε το βίντεο ντοκουμέντο",
+    "thumbnail": "https://i2.ytimg.com/vi/A9HYlM3ttBA/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-06T13:10:52+00:00"
+  },
+  {
+    "id": "bFTYQhpPJkQ",
+    "videoId": "bFTYQhpPJkQ",
+    "title": "Χωρίς θέρμανση δεκάδες σχολεία – Τι έχει συμβεί στον Δήμο Αχαρνών  | Weekend Live | 06/12/2026",
+    "thumbnail": "https://i3.ytimg.com/vi/bFTYQhpPJkQ/hqdefault.jpg",
+    "teams": "Χωρίς θέρμανση δεκάδες σχολεία vs Τι έχει συμβεί στον Δήμο Αχαρνών",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-06T13:01:59+00:00"
+  },
+  {
+    "id": "XtSNfi7Bpxg",
+    "videoId": "XtSNfi7Bpxg",
+    "title": "Αδύναμος Κρίκος: Η πολιτική κουβέντα με τον Φώτη και το «ρεφενέ» που μπέρδεψε τον παίκτη",
+    "thumbnail": "https://i1.ytimg.com/vi/XtSNfi7Bpxg/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Open TV",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-06T12:38:28+00:00"
+  },
+  {
     "id": "H8KHffvb4g0",
     "videoId": "H8KHffvb4g0",
     "title": "AEK F.C. - Press Conference AEK - GALATASARAY",
@@ -118,30 +154,6 @@
     "source": "broadcaster",
     "platform": "youtube",
     "pubDate": "2026-12-05T17:39:58+00:00"
-  },
-  {
-    "id": "TD-iVfFDPrg",
-    "videoId": "TD-iVfFDPrg",
-    "title": "Μπόρνμουθ - Χαλ: 0-2 (MD 14, 05/11/2026)",
-    "thumbnail": "https://i1.ytimg.com/vi/TD-iVfFDPrg/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-05T17:29:17+00:00"
-  },
-  {
-    "id": "uSQNfuFkBIo",
-    "videoId": "uSQNfuFkBIo",
-    "title": "Λιντς - Ίπσουιτς: 2-1 (MD 14, 05/12/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/uSQNfuFkBIo/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-05T17:21:33+00:00"
   },
   {
     "id": "ivIIPGq3M8I",
