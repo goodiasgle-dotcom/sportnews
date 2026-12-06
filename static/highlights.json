@@ -1,5 +1,17 @@
 [
   {
+    "id": "H8KHffvb4g0",
+    "videoId": "H8KHffvb4g0",
+    "title": "AEK F.C. - Press Conference AEK - GALATASARAY",
+    "thumbnail": "https://i1.ytimg.com/vi/H8KHffvb4g0/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-06T00:47:04+00:00"
+  },
+  {
     "id": "FVvlDorEbHM",
     "videoId": "FVvlDorEbHM",
     "title": "Μπρέντφορντ - Μάντσεστερ Σίτι: 1-1(MD 14, 05/12/2026)",
@@ -130,18 +142,6 @@
     "source": "broadcaster",
     "platform": "youtube",
     "pubDate": "2026-12-05T17:21:33+00:00"
-  },
-  {
-    "id": "GQpeNwKzBII",
-    "videoId": "GQpeNwKzBII",
-    "title": "Ουνιόν Βερολίνου - Αμβούργο: 1-2 (MD 12, 05/12/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/GQpeNwKzBII/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-05T17:14:37+00:00"
   },
   {
     "id": "ivIIPGq3M8I",
@@ -610,18 +610,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-22T13:36:06+00:00"
-  },
-  {
-    "id": "O9P-nX1QzLA",
-    "videoId": "O9P-nX1QzLA",
-    "title": "Super League K17: ΑΕΚ-Καλαμάτα 6-1 | AEK F.C.",
-    "thumbnail": "https://i4.ytimg.com/vi/O9P-nX1QzLA/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-22T10:21:54+00:00"
   },
   {
     "id": "F76jW2qUyaY",
