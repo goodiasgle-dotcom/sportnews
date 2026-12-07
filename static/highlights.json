@@ -1,5 +1,41 @@
 [
   {
+    "id": "ImoKTLwIzxg",
+    "videoId": "ImoKTLwIzxg",
+    "title": "Η παρακάμερα του ΠΑΟΚ-Βόλος - PAOK TV",
+    "thumbnail": "https://i2.ytimg.com/vi/ImoKTLwIzxg/hqdefault.jpg",
+    "teams": "ΠΑΟΚ vs Βόλος",
+    "competition": "league",
+    "channel": "PAOK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T13:18:53+00:00"
+  },
+  {
+    "id": "YW94OEA3bVI",
+    "videoId": "YW94OEA3bVI",
+    "title": "Αργύρης Αργυρίου και Θανάσης Φιλιππιάδης στο AEK TV | AEK F.C.",
+    "thumbnail": "https://i2.ytimg.com/vi/YW94OEA3bVI/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T10:04:01+00:00"
+  },
+  {
+    "id": "N4XX5f0CnGQ",
+    "videoId": "N4XX5f0CnGQ",
+    "title": "Super League K15: ΑΕΚ - Ολυμπιακός 2-2 | AEK F.C.",
+    "thumbnail": "https://i3.ytimg.com/vi/N4XX5f0CnGQ/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T09:42:03+00:00"
+  },
+  {
     "id": "_jD88SWJeNk",
     "videoId": "_jD88SWJeNk",
     "title": "Γκρέμιο - Παλμέιρας: 1-2 (highlights)",
@@ -178,42 +214,6 @@
     "source": "broadcaster",
     "platform": "youtube",
     "pubDate": "2026-12-06T16:38:29+00:00"
-  },
-  {
-    "id": "SSeq2Be1ibI",
-    "videoId": "SSeq2Be1ibI",
-    "title": "Νιουκάστλ - Σάντερλαντ: 0-1 (MD 14, 06/12/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/SSeq2Be1ibI/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T16:37:54+00:00"
-  },
-  {
-    "id": "wyhjZ3vYZzw",
-    "videoId": "wyhjZ3vYZzw",
-    "title": "Γ. Λύρας – Πλ. Χειρουργός: Τρία πιθανά κρούσματα ιατρογενούς αλλαντίασης από botox στην Ελλάδα",
-    "thumbnail": "https://i4.ytimg.com/vi/wyhjZ3vYZzw/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T13:39:36+00:00"
-  },
-  {
-    "id": "Yyn-Lg6nOjc",
-    "videoId": "Yyn-Lg6nOjc",
-    "title": "Κακοποίηση παιδιών:Η διαδικασία και τα κενά μετά από μία αναφορά – Τι λέει το «Χαμόγελο του Παιδιού»",
-    "thumbnail": "https://i2.ytimg.com/vi/Yyn-Lg6nOjc/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T13:29:16+00:00"
   },
   {
     "id": "H8KHffvb4g0",
@@ -528,18 +528,6 @@
     "pubDate": "2026-11-24T15:52:21+00:00"
   },
   {
-    "id": "FpxQckdmNCU",
-    "videoId": "FpxQckdmNCU",
-    "title": "Το ταξίδι της ΑΕΚ στην Ιταλία! | AEK F.C.",
-    "thumbnail": "https://i3.ytimg.com/vi/FpxQckdmNCU/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-24T10:29:44+00:00"
-  },
-  {
     "id": "ptuXI3NGPQg",
     "videoId": "ptuXI3NGPQg",
     "title": "🔴 Λυτρωτής Μπρέγκου, Διαιτητικά όργια στη Λάρισα ,Μπορούσε ο ΟΦΗ & Το κλείσιμο με Αστέρας-Άρης",
@@ -562,18 +550,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-23T17:59:06+00:00"
-  },
-  {
-    "id": "pIm57B9BAEY",
-    "videoId": "pIm57B9BAEY",
-    "title": "AEK F.C. - Press Conference COMO - AEK",
-    "thumbnail": "https://i1.ytimg.com/vi/pIm57B9BAEY/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-23T17:58:58+00:00"
   },
   {
     "id": "jtu4x-noSEg",
@@ -718,29 +694,5 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-09T09:55:07+00:00"
-  },
-  {
-    "id": "5mr_vJbvRbk",
-    "videoId": "5mr_vJbvRbk",
-    "title": "Κ19 ΟΦΗ - Κ19 ΑΤΡΟΜΗΤΟΣ LIVE  07/11/2026",
-    "thumbnail": "https://i2.ytimg.com/vi/5mr_vJbvRbk/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "OFI CRETE FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-07T13:14:30+00:00"
-  },
-  {
-    "id": "3-p69v0HW_k",
-    "videoId": "3-p69v0HW_k",
-    "title": "Unbeaten. Unbothered. 3/3. - Aftermovie v CSKA Sofia 04.11.2026",
-    "thumbnail": "https://i4.ytimg.com/vi/3-p69v0HW_k/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Panathinaikos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-07T12:01:18+00:00"
   }
 ]
