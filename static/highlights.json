@@ -1,5 +1,113 @@
 [
   {
+    "id": "Z-ZxHEpOBcE",
+    "videoId": "Z-ZxHEpOBcE",
+    "title": "Ο Μ. Πασχαλίδης θυμάται το ευρωπαϊκό της ΑΕΚ το 68' | All In | 08/12/2026",
+    "thumbnail": "https://i3.ytimg.com/vi/Z-ZxHEpOBcE/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-08T00:12:31+00:00"
+  },
+  {
+    "id": "kI-KPd3Mt3o",
+    "videoId": "kI-KPd3Mt3o",
+    "title": "Μίλτος Πασχαλίδης: Δεν λατρεύω το ποδόσφαιρο λατρεύω την ΑΕΚ | All In | 08/12/2026",
+    "thumbnail": "https://i4.ytimg.com/vi/kI-KPd3Mt3o/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T23:41:35+00:00"
+  },
+  {
+    "id": "csG_bFFq7nA",
+    "videoId": "csG_bFFq7nA",
+    "title": "Ο Κώστας Κατσουράνης αναλύει το ματς Παναθηναϊκός – Άρης | All In | 07/12/2026",
+    "thumbnail": "https://i4.ytimg.com/vi/csG_bFFq7nA/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T23:26:39+00:00"
+  },
+  {
+    "id": "q030lbbFqSg",
+    "videoId": "q030lbbFqSg",
+    "title": "Η παρακάμερα του μεγάλου ματς Παναθηναϊκός – Άρης | All In | 07/12/2026",
+    "thumbnail": "https://i2.ytimg.com/vi/q030lbbFqSg/hqdefault.jpg",
+    "teams": "μεγάλου ματς Παναθηναϊκός vs Άρης | All In |",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T23:25:59+00:00"
+  },
+  {
+    "id": "GCRYA6l7BME",
+    "videoId": "GCRYA6l7BME",
+    "title": "Σαμαράς για Τότεναμ - Άρσεναλ: «Κακό ντέρμπι, δεν θα το θυμόμαστε»",
+    "thumbnail": "https://i4.ytimg.com/vi/GCRYA6l7BME/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T20:34:52+00:00"
+  },
+  {
+    "id": "VaUPOeQ3lhE",
+    "videoId": "VaUPOeQ3lhE",
+    "title": "Σαμαράς για τις κατηγορίες της Σίτι: «Μπορεί να καταστραφεί το φετινό πρωτάθλημα»",
+    "thumbnail": "https://i3.ytimg.com/vi/VaUPOeQ3lhE/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T20:33:39+00:00"
+  },
+  {
+    "id": "tLFwXG1PFFI",
+    "videoId": "tLFwXG1PFFI",
+    "title": "Σαμαράς για Τσέλσι - Λίβερπουλ: «Δεν άντεξε την πίεση η Λίβερπουλ, το χειρότερο παιχνίδι της»",
+    "thumbnail": "https://i1.ytimg.com/vi/tLFwXG1PFFI/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T20:33:33+00:00"
+  },
+  {
+    "id": "t-wNQSSq54w",
+    "videoId": "t-wNQSSq54w",
+    "title": "From the Spot to the Skies ✌️ - Aftermovie v Aris 06.12.2026",
+    "thumbnail": "https://i1.ytimg.com/vi/t-wNQSSq54w/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Panathinaikos FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T17:00:14+00:00"
+  },
+  {
+    "id": "H8KHffvb4g0",
+    "videoId": "H8KHffvb4g0",
+    "title": "AEK F.C. - Press Conference AEK - GALATASARAY",
+    "thumbnail": "https://i1.ytimg.com/vi/H8KHffvb4g0/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-07T16:25:43+00:00"
+  },
+  {
     "id": "ImoKTLwIzxg",
     "videoId": "ImoKTLwIzxg",
     "title": "Η παρακάμερα του ΠΑΟΚ-Βόλος - PAOK TV",
@@ -36,30 +144,6 @@
     "pubDate": "2026-12-07T09:42:03+00:00"
   },
   {
-    "id": "_jD88SWJeNk",
-    "videoId": "_jD88SWJeNk",
-    "title": "Γκρέμιο - Παλμέιρας: 1-2 (highlights)",
-    "thumbnail": "https://i4.ytimg.com/vi/_jD88SWJeNk/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T21:54:49+00:00"
-  },
-  {
-    "id": "qDbvRNQv4XQ",
-    "videoId": "qDbvRNQv4XQ",
-    "title": "ΠΑΟΚ - Βόλος: 2-0 (MD 13, 06/12/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/qDbvRNQv4XQ/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T20:38:27+00:00"
-  },
-  {
     "id": "c7k6fq7O6CI",
     "videoId": "c7k6fq7O6CI",
     "title": "Τα στιγμιότυπα του ΠΑΟΚ-Βόλος- PAOK TV",
@@ -84,30 +168,6 @@
     "pubDate": "2026-12-06T20:08:30+00:00"
   },
   {
-    "id": "bGd14yq4MRU",
-    "videoId": "bGd14yq4MRU",
-    "title": "⚫⚪🔥 Στο δεύτερο γκολ του ΠΑΟΚ το μισό ανήκει στον Λουσέ",
-    "thumbnail": "https://i3.ytimg.com/vi/bGd14yq4MRU/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T20:08:28+00:00"
-  },
-  {
-    "id": "zgRKuXcawC4",
-    "videoId": "zgRKuXcawC4",
-    "title": "ΠΑΟΚ - Βόλος 2-0: Τα γκολ της αναμέτρησης",
-    "thumbnail": "https://i3.ytimg.com/vi/zgRKuXcawC4/hqdefault.jpg",
-    "teams": "ΠΑΟΚ vs Βόλος",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T19:34:36+00:00"
-  },
-  {
     "id": "NaM06TM0Vqc",
     "videoId": "NaM06TM0Vqc",
     "title": "Panathinaikos v Aris (SLGR) | Highlights 06.12.26",
@@ -118,30 +178,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-12-06T19:34:09+00:00"
-  },
-  {
-    "id": "kSqlkrwDL6s",
-    "videoId": "kSqlkrwDL6s",
-    "title": "⚽💥 Τι γκολ ήταν αυτό από τον Μπένι!",
-    "thumbnail": "https://i4.ytimg.com/vi/kSqlkrwDL6s/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T19:28:10+00:00"
-  },
-  {
-    "id": "BRwveaLuccM",
-    "videoId": "BRwveaLuccM",
-    "title": "Έλβερσμπεργκ - Στουτγκάρδη: 5-2 (MD 12, 06/12/2026)",
-    "thumbnail": "https://i3.ytimg.com/vi/BRwveaLuccM/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T19:27:37+00:00"
   },
   {
     "id": "YVvyax5PJUA",
@@ -156,42 +192,6 @@
     "pubDate": "2026-12-06T19:16:00+00:00"
   },
   {
-    "id": "rlhHkAzYNMM",
-    "videoId": "rlhHkAzYNMM",
-    "title": "Τότεναμ - Άρσεναλ: 1-1 (MD 14, 06/12/2026)",
-    "thumbnail": "https://i3.ytimg.com/vi/rlhHkAzYNMM/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T18:47:16+00:00"
-  },
-  {
-    "id": "W9DK-K6D9Cw",
-    "videoId": "W9DK-K6D9Cw",
-    "title": "Έβερτον - Φούλαμ: 2-2 (MD 14, 06/12/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/W9DK-K6D9Cw/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T17:06:26+00:00"
-  },
-  {
-    "id": "5U7l8QZVvSY",
-    "videoId": "5U7l8QZVvSY",
-    "title": "Σάλκε - Ντόρτμουντ: 0-1 (MD 12, 06/12/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/5U7l8QZVvSY/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T16:51:27+00:00"
-  },
-  {
     "id": "ivIIPGq3M8I",
     "videoId": "ivIIPGq3M8I",
     "title": "Κ19 ΟΦΗ - Κ19  ΗΡΑΚΛΗΣ      LIVE  06/12/2026",
@@ -202,30 +202,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-12-06T16:41:03+00:00"
-  },
-  {
-    "id": "MVXpzrcQb0w",
-    "videoId": "MVXpzrcQb0w",
-    "title": "Asteras AKTOR - Κηφισιά: 1-4 (MD 13, 06/12/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/MVXpzrcQb0w/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T16:38:29+00:00"
-  },
-  {
-    "id": "H8KHffvb4g0",
-    "videoId": "H8KHffvb4g0",
-    "title": "AEK F.C. - Press Conference AEK - GALATASARAY",
-    "thumbnail": "https://i1.ytimg.com/vi/H8KHffvb4g0/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-06T00:47:04+00:00"
   },
   {
     "id": "rLmdnL3wxCk",
