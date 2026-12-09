@@ -1,5 +1,41 @@
 [
   {
+    "id": "IoWRmgwUnqM",
+    "videoId": "IoWRmgwUnqM",
+    "title": "🔴Αυτά είδαμε στον πρώτο γύρο – Ποιοι διεκδικούν το 5-8, ποιοι μπαίνουν σε περιπέτειες και τι έρχεται",
+    "thumbnail": "https://i2.ytimg.com/vi/IoWRmgwUnqM/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Score.gr",
+    "source": "news",
+    "platform": "youtube",
+    "pubDate": "2026-12-09T13:35:17+00:00"
+  },
+  {
+    "id": "y4QZ6vk3gNA",
+    "videoId": "y4QZ6vk3gNA",
+    "title": "Μια βραδιά στη Λισαβόνα Pre Game LIVE 9/12/26 MD-1",
+    "thumbnail": "https://i2.ytimg.com/vi/y4QZ6vk3gNA/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "OFI CRETE FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-09T12:15:50+00:00"
+  },
+  {
+    "id": "AQKT3n21Lnk",
+    "videoId": "AQKT3n21Lnk",
+    "title": "Ο Πέτρος Μάνταλος στο AEK TV | AEK F.C.",
+    "thumbnail": "https://i2.ytimg.com/vi/AQKT3n21Lnk/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-09T11:03:34+00:00"
+  },
+  {
     "id": "Wa_SB0HlyrM",
     "videoId": "Wa_SB0HlyrM",
     "title": "AEK F.C. - Press Conference AEK - GALATASARAY",
@@ -22,54 +58,6 @@
     "source": "broadcaster",
     "platform": "youtube",
     "pubDate": "2026-12-08T22:29:41+00:00"
-  },
-  {
-    "id": "2b8d3sUGLeg",
-    "videoId": "2b8d3sUGLeg",
-    "title": "Ο Αντώνης Ρέμος μιλά για την κόρη του, Ελένη - \"Πάντα θα στηρίζουμε τις επιλογές της\" |Πρωταγωνιστές",
-    "thumbnail": "https://i3.ytimg.com/vi/2b8d3sUGLeg/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-08T22:09:36+00:00"
-  },
-  {
-    "id": "AgMVTtBIh04",
-    "videoId": "AgMVTtBIh04",
-    "title": "Αντώνης Ρέμος: \"Δεν ήταν για εμένα οι ουσίες - Μ'αρέσει ο τζόγος γιατί είναι αδρεναλίνη\"",
-    "thumbnail": "https://i2.ytimg.com/vi/AgMVTtBIh04/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-08T22:09:33+00:00"
-  },
-  {
-    "id": "xG0_LnnFH_c",
-    "videoId": "xG0_LnnFH_c",
-    "title": "Ο Αντώνης Ρέμος μιλά για το διαζύγιο των γονιών του - \"Τον πατέρα μου έκανα 8 χρόνια να τον δω\"",
-    "thumbnail": "https://i1.ytimg.com/vi/xG0_LnnFH_c/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-08T22:09:30+00:00"
-  },
-  {
-    "id": "RXOLbycC97k",
-    "videoId": "RXOLbycC97k",
-    "title": "Ο Αντώνης Ρέμος μιλά για τον Δημήτρη Μητροπάνο - \"Τεράστιος και ταπεινός\" | Πρωταγωνιστές",
-    "thumbnail": "https://i3.ytimg.com/vi/RXOLbycC97k/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-08T21:46:52+00:00"
   },
   {
     "id": "ZcogrveStVU",
@@ -374,10 +362,10 @@
   {
     "id": "radzVjQWLj0",
     "videoId": "radzVjQWLj0",
-    "title": "LIVE - H Συνέντευξη Τύπου μετά τον αγώνα με τον Παναθηναϊκό!",
+    "title": "LIVE - H Συνέντευξη Τύπου ενόψει του αγώνα με την Τσέλιε!",
     "thumbnail": "https://i3.ytimg.com/vi/radzVjQWLj0/hqdefault.jpg",
     "teams": "",
-    "competition": "league",
+    "competition": "el",
     "channel": "Olympiacos FC",
     "source": "club",
     "platform": "youtube",
@@ -454,18 +442,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-29T22:30:38+00:00"
-  },
-  {
-    "id": "LikAGSJneEE",
-    "videoId": "LikAGSJneEE",
-    "title": "AEK F.C. - Pre Game AEK -  ΠΑΟΚ",
-    "thumbnail": "https://i1.ytimg.com/vi/LikAGSJneEE/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T19:19:22+00:00"
   },
   {
     "id": "3IobB1qIWQc",
@@ -682,41 +658,5 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-12T09:21:07+00:00"
-  },
-  {
-    "id": "slAtbKc67u0",
-    "videoId": "slAtbKc67u0",
-    "title": "Winning is a mentality ☘️ - Aftermovie v Iraklis 08.11.2026",
-    "thumbnail": "https://i4.ytimg.com/vi/slAtbKc67u0/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Panathinaikos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-09T16:30:22+00:00"
-  },
-  {
-    "id": "gIuPjozsKN4",
-    "videoId": "gIuPjozsKN4",
-    "title": "ARIS FC TV - Η παρακάμερα της νίκης με τον Παναιτωλικό",
-    "thumbnail": "https://i4.ytimg.com/vi/gIuPjozsKN4/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Aris FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-09T10:00:32+00:00"
-  },
-  {
-    "id": "7ULzOJuwz38",
-    "videoId": "7ULzOJuwz38",
-    "title": "Συνέντευξη Τύπου κ. Αλγουαθίλ (Ολυμπιακός - ΠΑΟΚ) / Press Conference (Olympiacos - PAOK)",
-    "thumbnail": "https://i4.ytimg.com/vi/7ULzOJuwz38/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-09T09:55:07+00:00"
   }
 ]
