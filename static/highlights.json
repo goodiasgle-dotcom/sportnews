@@ -1,5 +1,29 @@
 [
   {
+    "id": "XVYzT_N7kW0",
+    "videoId": "XVYzT_N7kW0",
+    "title": "Ύποπτες παρτίδες μπότοξ - Έρευνα για σκευάσματα χωρίς παραστατικά | Live You | 11/12/2026",
+    "thumbnail": "https://i1.ytimg.com/vi/XVYzT_N7kW0/hqdefault.jpg",
+    "teams": "Ύποπτες παρτίδες μπότοξ vs Έρευνα για σκευάσματα χωρίς παραστατικά",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-11T11:21:06+00:00"
+  },
+  {
+    "id": "AdgXkfdPWAU",
+    "videoId": "AdgXkfdPWAU",
+    "title": "Η παρακάμερα του ΠΑΟΚ-Χόφενχαϊμ - PAOKTV",
+    "thumbnail": "https://i2.ytimg.com/vi/AdgXkfdPWAU/hqdefault.jpg",
+    "teams": "ΠΑΟΚ vs Χόφενχαϊμ",
+    "competition": "league",
+    "channel": "PAOK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-11T10:28:20+00:00"
+  },
+  {
     "id": "782WrNRqCl4",
     "videoId": "782WrNRqCl4",
     "title": "Η συνέντευξη τύπου του ΟΦΗ μετά τον αγώνα με τη Μπενφίκα 10/12/26",
@@ -240,18 +264,6 @@
     "pubDate": "2026-12-08T21:34:21+00:00"
   },
   {
-    "id": "11KkDqJqyBA",
-    "videoId": "11KkDqJqyBA",
-    "title": "ΠΑΟΚ - Μπόσνα: 92 - 71 (MD 9, 08/12/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/11KkDqJqyBA/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-08T20:45:33+00:00"
-  },
-  {
     "id": "9-5aTf581ik",
     "videoId": "9-5aTf581ik",
     "title": "AEK F.C. - Pre Game AEK - GALATASARAY",
@@ -262,18 +274,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-12-08T20:02:39+00:00"
-  },
-  {
-    "id": "Najy4L23TUQ",
-    "videoId": "Najy4L23TUQ",
-    "title": "Μπαχτσεσεχίρ - Μπάλκαν: 108-68 (MD 9, 08/12/2026)",
-    "thumbnail": "https://i3.ytimg.com/vi/Najy4L23TUQ/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-08T18:44:35+00:00"
   },
   {
     "id": "A7VE1Mg9rSQ",
@@ -682,18 +682,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-23T17:55:36+00:00"
-  },
-  {
-    "id": "mDbdfVafYu8",
-    "videoId": "mDbdfVafYu8",
-    "title": "Η παρακάμερα του ΠΑΟΚ-Κηφισιά Tutu Deals - PAOK TV",
-    "thumbnail": "https://i2.ytimg.com/vi/mDbdfVafYu8/hqdefault.jpg",
-    "teams": "ΠΑΟΚ vs Κηφισιά Tutu Deals",
-    "competition": "league",
-    "channel": "PAOK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-23T13:04:54+00:00"
   },
   {
     "id": "15sFYHNTGKI",
