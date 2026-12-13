@@ -1,5 +1,77 @@
 [
   {
+    "id": "S6ACfpIO12Q",
+    "videoId": "S6ACfpIO12Q",
+    "title": "Η ανάλυση της πολυσυζητημένης φάσης στο Καλαμάτα-Παναιτωλικός",
+    "thumbnail": "https://i4.ytimg.com/vi/S6ACfpIO12Q/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-13T10:08:48+00:00"
+  },
+  {
+    "id": "kN3D_Fg3Sb0",
+    "videoId": "kN3D_Fg3Sb0",
+    "title": "AEK F.C. - Pre Game  AEK - VOLOS",
+    "thumbnail": "https://i4.ytimg.com/vi/kN3D_Fg3Sb0/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-13T09:50:59+00:00"
+  },
+  {
+    "id": "d_gC60zvTyk",
+    "videoId": "d_gC60zvTyk",
+    "title": "Πέταξαν τα κηπευτικά σε φτωχό συνταξιούχο χωρίς άδεια πωλητή - Του επέβαλαν πρόστιμο 8.500 ευρώ",
+    "thumbnail": "https://i1.ytimg.com/vi/d_gC60zvTyk/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-13T07:49:04+00:00"
+  },
+  {
+    "id": "Bh5R7IyYDbA",
+    "videoId": "Bh5R7IyYDbA",
+    "title": "Εννέα συλλήψεις σε Αγία Βαρβάρα και Κορυδαλλό για διακίνηση ναρκωτικών | Καλημέρα | 13/12/2026",
+    "thumbnail": "https://i3.ytimg.com/vi/Bh5R7IyYDbA/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-13T07:46:09+00:00"
+  },
+  {
+    "id": "62iqnN7YXkM",
+    "videoId": "62iqnN7YXkM",
+    "title": "Ανησυχία για επικίνδυνο challenge - 14χρονος έχασε τις αισθήσεις του μέσα στο σχολείο | Καλημέρα",
+    "thumbnail": "https://i3.ytimg.com/vi/62iqnN7YXkM/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-13T07:44:47+00:00"
+  },
+  {
+    "id": "EgKS2eD2uXI",
+    "videoId": "EgKS2eD2uXI",
+    "title": "Κ19 ΟΦΗ -   Κ19 ΒΟΛΟΣ       LIVE  11/12/2026",
+    "thumbnail": "https://i2.ytimg.com/vi/EgKS2eD2uXI/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "OFI CRETE FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-13T01:01:24+00:00"
+  },
+  {
     "id": "_dD1vv-0W3E",
     "videoId": "_dD1vv-0W3E",
     "title": "Δ. Δρέσδης-Κότμπους: 3-0 (MD 15, 12/12/2026)",
@@ -46,30 +118,6 @@
     "source": "broadcaster",
     "platform": "youtube",
     "pubDate": "2026-12-12T18:24:26+00:00"
-  },
-  {
-    "id": "faBeoKm-4AE",
-    "videoId": "faBeoKm-4AE",
-    "title": "🟡🔵⚽ Ο Μπάτζι χρειάστηκε μόλις μία επαφή!",
-    "thumbnail": "https://i3.ytimg.com/vi/faBeoKm-4AE/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-12T17:06:16+00:00"
-  },
-  {
-    "id": "EgKS2eD2uXI",
-    "videoId": "EgKS2eD2uXI",
-    "title": "Κ19 ΟΦΗ -   Κ19 ΒΟΛΟΣ       LIVE  11/12/2026",
-    "thumbnail": "https://i2.ytimg.com/vi/EgKS2eD2uXI/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "OFI CRETE FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-11T19:30:46+00:00"
   },
   {
     "id": "AdgXkfdPWAU",
@@ -490,18 +538,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-29T23:32:52+00:00"
-  },
-  {
-    "id": "aBddgVPHLao",
-    "videoId": "aBddgVPHLao",
-    "title": "AEK F.C. - Post Game AEK -  ΠΑΟΚ",
-    "thumbnail": "https://i2.ytimg.com/vi/aBddgVPHLao/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T22:30:38+00:00"
   },
   {
     "id": "3IobB1qIWQc",
