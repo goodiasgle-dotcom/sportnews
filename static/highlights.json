@@ -1,17 +1,5 @@
 [
   {
-    "id": "CWBHVy-iqsg",
-    "videoId": "CWBHVy-iqsg",
-    "title": "Playmakers, B’ μέρος (16/12/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/CWBHVy-iqsg/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-16T22:40:29+00:00"
-  },
-  {
     "id": "ZRCKCUsilZc",
     "videoId": "ZRCKCUsilZc",
     "title": "Η συνέντευξη Τύπου του Μάρκο Νίκολιτς μετά το 3-0 στο Περιστέρι | AEK F.C.",
@@ -72,18 +60,6 @@
     "pubDate": "2026-12-14T15:53:29+00:00"
   },
   {
-    "id": "-UuN40HHe_c",
-    "videoId": "-UuN40HHe_c",
-    "title": "Η παρακάμερα του Ατρόμητος - Ολυμπιακός! / Atromitos - Olympiacos behind the scenes!",
-    "thumbnail": "https://i2.ytimg.com/vi/-UuN40HHe_c/hqdefault.jpg",
-    "teams": "Ατρόμητος vs Ολυμπιακός! / Atromitos",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-14T15:44:28+00:00"
-  },
-  {
     "id": "HH-gVesnFMw",
     "videoId": "HH-gVesnFMw",
     "title": "Η παρακάμερα του αγώνα ΑΕΚ-Βόλος 4-0 | AEK F.C.",
@@ -106,18 +82,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-12-14T13:23:49+00:00"
-  },
-  {
-    "id": "mdSbgTY9mLg",
-    "videoId": "mdSbgTY9mLg",
-    "title": "Συνέντευξη Τύπου κ. Αλγουαθίλ (Ατρόμητος - Ολυμπιακός)",
-    "thumbnail": "https://i2.ytimg.com/vi/mdSbgTY9mLg/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-14T11:42:19+00:00"
   },
   {
     "id": "XALbRl3QPnE",
@@ -228,30 +192,6 @@
     "pubDate": "2026-12-13T19:08:02+00:00"
   },
   {
-    "id": "XREv67tFIeo",
-    "videoId": "XREv67tFIeo",
-    "title": "LIVE - Η προθέρμανση της ομάδας μας! / LIVE - The players are out for the warm-up!",
-    "thumbnail": "https://i1.ytimg.com/vi/XREv67tFIeo/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-13T17:02:23+00:00"
-  },
-  {
-    "id": "7iaBptog0NM",
-    "videoId": "7iaBptog0NM",
-    "title": "LIVE - Η προθέρμανση της ομάδας μας! / LIVE - The players are out for the warm-up!",
-    "thumbnail": "https://i4.ytimg.com/vi/7iaBptog0NM/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-13T14:45:22+00:00"
-  },
-  {
     "id": "EgKS2eD2uXI",
     "videoId": "EgKS2eD2uXI",
     "title": "Κ19 ΟΦΗ -   Κ19 ΒΟΛΟΣ       LIVE  11/12/2026",
@@ -322,30 +262,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-12-09T19:31:13+00:00"
-  },
-  {
-    "id": "f0MIU7rRCZ8",
-    "videoId": "f0MIU7rRCZ8",
-    "title": "LIVE - Τελευταία προπόνηση της ομάδας μας πριν το ματς με την Τσέλιε!",
-    "thumbnail": "https://i3.ytimg.com/vi/f0MIU7rRCZ8/hqdefault.jpg",
-    "teams": "",
-    "competition": "el",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-09T18:31:28+00:00"
-  },
-  {
-    "id": "radzVjQWLj0",
-    "videoId": "radzVjQWLj0",
-    "title": "LIVE - H Συνέντευξη Τύπου ενόψει του αγώνα με την Τσέλιε!",
-    "thumbnail": "https://i3.ytimg.com/vi/radzVjQWLj0/hqdefault.jpg",
-    "teams": "",
-    "competition": "el",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-09T18:16:10+00:00"
   },
   {
     "id": "IoWRmgwUnqM",
@@ -492,18 +408,6 @@
     "pubDate": "2026-12-02T20:19:03+00:00"
   },
   {
-    "id": "Ag7MD91nu-U",
-    "videoId": "Ag7MD91nu-U",
-    "title": "LIVE - H Συνέντευξη Τύπου μετά τον αγώνα με τον Παναθηναϊκό!",
-    "thumbnail": "https://i2.ytimg.com/vi/Ag7MD91nu-U/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-02T20:16:10+00:00"
-  },
-  {
     "id": "vaNt5xPi3Ng",
     "videoId": "vaNt5xPi3Ng",
     "title": "When it rains, it pours 🌧️ - Aftermovie v Atromitos 29.11.2026",
@@ -540,18 +444,6 @@
     "pubDate": "2026-11-28T00:17:25+00:00"
   },
   {
-    "id": "-e2ELgoOy2w",
-    "videoId": "-e2ELgoOy2w",
-    "title": "Συνέντευξη Τύπου κ. Αλγουαθίλ (Ολυμπιακός - Μίλαν)",
-    "thumbnail": "https://i2.ytimg.com/vi/-e2ELgoOy2w/hqdefault.jpg",
-    "teams": "",
-    "competition": "el",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-27T12:42:59+00:00"
-  },
-  {
     "id": "VwJdwaWOKXc",
     "videoId": "VwJdwaWOKXc",
     "title": "Press Conference  OFI Crete FC - Anderlecht 26/11/26",
@@ -562,18 +454,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-27T11:23:58+00:00"
-  },
-  {
-    "id": "Yelyxu0Bcxc",
-    "videoId": "Yelyxu0Bcxc",
-    "title": "LIVE - Τελευταία προπόνηση της ομάδας μας πριν το ματς με τη Μίλαν!",
-    "thumbnail": "https://i2.ytimg.com/vi/Yelyxu0Bcxc/hqdefault.jpg",
-    "teams": "",
-    "competition": "el",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-25T18:17:02+00:00"
   },
   {
     "id": "tCQGiaj7pcQ",
@@ -588,18 +468,6 @@
     "pubDate": "2026-11-25T15:44:36+00:00"
   },
   {
-    "id": "EHRAsRRObLs",
-    "videoId": "EHRAsRRObLs",
-    "title": "LIVE - H Συνέντευξη Τύπου ενόψει του αγώνα με τη Μίλαν!",
-    "thumbnail": "https://i2.ytimg.com/vi/EHRAsRRObLs/hqdefault.jpg",
-    "teams": "",
-    "competition": "el",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-25T15:11:11+00:00"
-  },
-  {
     "id": "ptuXI3NGPQg",
     "videoId": "ptuXI3NGPQg",
     "title": "🔴 Λυτρωτής Μπρέγκου, Διαιτητικά όργια στη Λάρισα ,Μπορούσε ο ΟΦΗ & Το κλείσιμο με Αστέρας-Άρης",
@@ -610,29 +478,5 @@
     "source": "news",
     "platform": "youtube",
     "pubDate": "2026-11-24T00:07:46+00:00"
-  },
-  {
-    "id": "sCgZVCjy6zQ",
-    "videoId": "sCgZVCjy6zQ",
-    "title": "Η παρακάμερα του Ολυμπιακός - Ηρακλής! / Olympiacos - Iraklis behind the scenes!",
-    "thumbnail": "https://i4.ytimg.com/vi/sCgZVCjy6zQ/hqdefault.jpg",
-    "teams": "Ολυμπιακός vs Ηρακλής! / Olympiacos",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-23T17:59:06+00:00"
-  },
-  {
-    "id": "hl6AUFj6qes",
-    "videoId": "hl6AUFj6qes",
-    "title": "LIVE - H Συνέντευξη Τύπου μετά τον αγώνα με τον ΠΟΤ Ηρακλή!",
-    "thumbnail": "https://i1.ytimg.com/vi/hl6AUFj6qes/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-22T19:52:25+00:00"
   }
 ]
