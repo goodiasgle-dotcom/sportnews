@@ -1,53 +1,5 @@
 [
   {
-    "id": "WYv_1lS17yc",
-    "videoId": "WYv_1lS17yc",
-    "title": "Τελευταία εξέλιξη: Έντονος διάλογος εισαγγελέα - Γρ. Δημητριάδη | Αταίριαστοι | 23/12/2026",
-    "thumbnail": "https://i4.ytimg.com/vi/WYv_1lS17yc/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-23T09:24:05+00:00"
-  },
-  {
-    "id": "aPA4PWhgT4Y",
-    "videoId": "aPA4PWhgT4Y",
-    "title": "Νέος νόμος για τις πολυκατοικίες - Λύνει προβλήματα ή δημιουργεί νέα; | Αταίριαστοι | 23/12/2026",
-    "thumbnail": "https://i2.ytimg.com/vi/aPA4PWhgT4Y/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-23T09:02:28+00:00"
-  },
-  {
-    "id": "69Z7D_7x4EM",
-    "videoId": "69Z7D_7x4EM",
-    "title": "Αμπελώνας Λάρισας: Χριστούγεννα με άδειες στάνες – Στα όρια τους οι κτηνοτρόφοι | Αταίριαστοι",
-    "thumbnail": "https://i3.ytimg.com/vi/69Z7D_7x4EM/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-23T08:37:13+00:00"
-  },
-  {
-    "id": "hm8-H6W2qNU",
-    "videoId": "hm8-H6W2qNU",
-    "title": "Σε έξαρση γρίπη και Covid: Γιατί εξαπλώνονται τόσο γρήγορα - \"Καμπανάκι\" για τα ρεβεγιόν",
-    "thumbnail": "https://i1.ytimg.com/vi/hm8-H6W2qNU/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-12-23T08:33:11+00:00"
-  },
-  {
     "id": "CKFm4r2MWxg",
     "videoId": "CKFm4r2MWxg",
     "title": "Playmakers, B’ μέρος (22/12/2026)",
@@ -70,6 +22,18 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-12-22T15:34:30+00:00"
+  },
+  {
+    "id": "vtdWheEpMN8",
+    "videoId": "vtdWheEpMN8",
+    "title": "AEK F.C. -  7 μμ: Pre Game Show Ολυμπιακός - ΑΕΚ με μεγάλο διαγωνισμό για ταξίδι στο Ντόρτμουντ!",
+    "thumbnail": "https://i3.ytimg.com/vi/vtdWheEpMN8/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-12-22T15:17:42+00:00"
   },
   {
     "id": "cRnZPvX49k4",
@@ -528,18 +492,6 @@
     "pubDate": "2026-12-09T13:35:17+00:00"
   },
   {
-    "id": "AQKT3n21Lnk",
-    "videoId": "AQKT3n21Lnk",
-    "title": "Ο Πέτρος Μάνταλος στο AEK TV | AEK F.C.",
-    "thumbnail": "https://i2.ytimg.com/vi/AQKT3n21Lnk/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-12-09T11:03:34+00:00"
-  },
-  {
     "id": "t-wNQSSq54w",
     "videoId": "t-wNQSSq54w",
     "title": "From the Spot to the Skies ✌️ - Aftermovie v Aris 06.12.2026",
@@ -658,18 +610,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-27T11:23:58+00:00"
-  },
-  {
-    "id": "Yelyxu0Bcxc",
-    "videoId": "Yelyxu0Bcxc",
-    "title": "LIVE - Τελευταία προπόνηση της ομάδας μας πριν το ματς με τη Μίλαν!",
-    "thumbnail": "https://i2.ytimg.com/vi/Yelyxu0Bcxc/hqdefault.jpg",
-    "teams": "",
-    "competition": "el",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-25T18:17:02+00:00"
   },
   {
     "id": "tCQGiaj7pcQ",
